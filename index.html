@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta
+    name="description"
+    content="BookLocal: a barber booking portfolio project by Isaac Elijah Udoh."
+  >
+
+  <meta name="theme-color" content="#183c34">
+
+  <title>BookLocal | Your next fresh look</title>
+
+  <link rel="stylesheet" href="style.css">
+  
+</head>
+
+<body>
+  <a class="skip-link" href="#main-content">
+    Skip to content
+  </a>
+
+  <header class="site-header">
+    <div class="container header-content">
+      <a class="logo" href="#explore" aria-label="BookLocal home">
+        <span class="logo-icon" aria-hidden="true">b</span>
+        <span>book<span class="logo-light">local</span>.</span>
+      </a>
+
+      <nav class="navigation" aria-label="Main navigation">
+        <a href="#explore" data-nav="explore">Explore</a>
+        <a href="#bookings" data-nav="bookings">My bookings</a>
+        <a href="#owner" data-nav="owner">Owner demo</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- <div class="demo-banner">
+    Portfolio demo · Appointments are saved in this browser.
+    No booking is sent to a real business.
+  </div> -->
+
+  <main id="main-content">
+    <!-- EXPLORE PAGE -->
+    <section id="explore" class="page">
+      <div class="container">
+        <section class="hero">
+          <div class="hero-copy">
+            <p class="eyebrow">GOOD HAIR. LESS WAITING.</p>
+
+            <h1>
+              Your next fresh look.
+              <span>Booked in a few clicks.</span>
+            </h1>
+
+            <p class="hero-description">
+              Choose your service, find a time that fits your day,
+              and leave the waiting behind.
+            </p>
+
+            <button id="browse-services" class="button primary">
+              Explore services
+            </button>
+
+            <div class="hero-benefits">
+              <span>✓ Choose your barber</span>
+              <span>✓ Know the price upfront</span>
+              <span>✓ No account needed</span>
+            </div>
+          </div>
+
+          <aside class="preview-card" aria-label="Sample appointment preview">
+            <div class="preview-heading">
+              <span class="preview-symbol" aria-hidden="true">✂</span>
+              <span class="preview-badge">SAMPLE PREVIEW</span>
+            </div>
+
+            <p class="preview-eyebrow">A LITTLE MORE ORGANISED</p>
+
+            <h2>Your day.<br>Sorted.</h2>
+
+            <div class="preview-appointment">
+              <span class="avatar">AD</span>
+
+              <div>
+                <strong>Alex Demo</strong>
+                <span>Classic haircut · Tobi</span>
+              </div>
+
+              <span class="preview-time">10:30 AM</span>
+            </div>
+
+            <div class="preview-appointment">
+              <span class="avatar peach">JD</span>
+
+              <div>
+                <strong>Jamie Demo</strong>
+                <span>Skin fade · Emeka</span>
+              </div>
+
+              <span class="preview-time">11:00 AM</span>
+            </div>
+
+            <p class="preview-footer">
+              Your service. Your barber. Your time.
+            </p>
+          </aside>
+        </section>
+
+        <section id="services" class="services-section">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">YOUR NEXT GOOD HAIR DAY</p>
+              <h2>Find your fresh look.</h2>
+            </div>
+
+            <span class="location-label">Wuse 2, Abuja</span>
+          </div>
+
+          <div class="shop-information">
+            <div>
+              <span class="small-label">SAMPLE BARBERSHOP</span>
+              <h3>The Good Cut Studio</h3>
+
+              <p>
+                Fresh cuts, good conversation, and a chair
+                that feels like yours.
+              </p>
+            </div>
+
+            <div class="shop-hours">
+              <strong>Monday – Saturday</strong>
+              <span>9:00 AM – 6:00 PM · WAT</span>
+            </div>
+          </div>
+
+          <div class="category-filters" aria-label="Filter services">
+            <button
+              class="filter-button active"
+              data-category="all"
+              aria-pressed="true"
+            >
+              All services
+            </button>
+
+            <button
+              class="filter-button"
+              data-category="Haircuts"
+              aria-pressed="false"
+            >
+              Haircuts
+            </button>
+
+            <button
+              class="filter-button"
+              data-category="Grooming"
+              aria-pressed="false"
+            >
+              Grooming
+            </button>
+          </div>
+
+          <div id="service-grid" class="service-grid"></div>
+        </section>
+
+        <section class="how-section">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">SIMPLE FROM START TO FINISH</p>
+              <h2>Make a little time for you.</h2>
+            </div>
+          </div>
+
+          <div class="how-grid">
+            <article>
+              <span class="step-icon" aria-hidden="true">✂</span>
+              <h3>Choose your service</h3>
+              <p>
+                Pick a quick tidy-up, a fresh fade,
+                or the complete look.
+              </p>
+            </article>
+
+            <article>
+              <span class="step-icon" aria-hidden="true">◷</span>
+              <h3>Find your time</h3>
+              <p>
+                Choose a barber, select your date,
+                and find an available appointment.
+              </p>
+            </article>
+
+            <article>
+              <span class="step-icon" aria-hidden="true">✓</span>
+              <h3>Save your booking</h3>
+              <p>
+                Keep your reference and manage
+                your demo appointment whenever you need.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section class="business-callout">
+          <div>
+            <p class="eyebrow">BEHIND THE CHAIR?</p>
+            <h2>A clearer view of your day.</h2>
+
+            <p>
+              Explore the owner dashboard to manage
+              the appointments created on this browser.
+            </p>
+          </div>
+
+          <a href="#owner" class="button light">
+            Explore owner demo
+          </a>
+        </section>
+      </div>
+    </section>
+
+    <!-- CUSTOMER BOOKINGS PAGE -->
+    <section id="bookings" class="page" hidden>
+      <div class="container page-content">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">YOUR PLANS, IN ONE PLACE</p>
+            <h1>My demo bookings</h1>
+          </div>
+
+          <a href="#explore" class="button primary">
+            Book a service
+          </a>
+        </div>
+
+        <p class="page-description">
+          View, reschedule, or cancel appointments created
+          in this browser.
+        </p>
+
+        <div id="booking-list" class="booking-grid"></div>
+      </div>
+    </section>
+
+    <!-- OWNER DEMO PAGE -->
+    <section id="owner" class="page" hidden>
+      <div class="container page-content">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">THE GOOD CUT STUDIO</p>
+            <h1>Your day, looking good.</h1>
+          </div>
+
+          <button id="export-bookings" class="button secondary">
+            Export CSV
+          </button>
+        </div>
+
+        <p class="notice">
+          Owner demo: this dashboard shows bookings stored
+          in this browser. Secure owner login will be added later.
+        </p>
+
+        <div class="stats-grid">
+          <article class="stat-card">
+            <span>Total bookings</span>
+            <strong id="stat-total">0</strong>
+          </article>
+
+          <article class="stat-card">
+            <span>Upcoming</span>
+            <strong id="stat-upcoming">0</strong>
+          </article>
+
+          <article class="stat-card">
+            <span>Completed</span>
+            <strong id="stat-completed">0</strong>
+          </article>
+
+          <article class="stat-card">
+            <span>Scheduled value</span>
+            <strong id="stat-value">₦0</strong>
+          </article>
+        </div>
+
+        <p class="small-text">
+          Scheduled value includes confirmed and completed
+          demo bookings. It does not represent payments received.
+        </p>
+
+        <section class="dashboard-panel">
+          <div class="dashboard-controls">
+            <label class="search-label">
+              Search appointments
+
+              <input
+                id="owner-search"
+                type="search"
+                placeholder="Customer, service, or reference"
+              >
+            </label>
+
+            <label>
+              Status
+
+              <select id="owner-status">
+                <option value="all">All appointments</option>
+                <option value="confirmed">Confirmed</option>
+                <option value="completed">Completed</option>
+                <option value="cancelled">Cancelled</option>
+              </select>
+            </label>
+          </div>
+
+          <div class="table-wrapper">
+            <table>
+              <thead>
+                <tr>
+                  <th scope="col">Customer</th>
+                  <th scope="col">Service</th>
+                  <th scope="col">Date and time</th>
+                  <th scope="col">Barber</th>
+                  <th scope="col">Amount</th>
+                  <th scope="col">Status</th>
+                  <th scope="col">Actions</th>
+                </tr>
+              </thead>
+
+              <tbody id="owner-table"></tbody>
+            </table>
+          </div>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>
+        Designed and developed by
+        <strong>Isaac Elijah Udoh</strong>
+      </p>
+
+      <p>BookLocal · HTML, CSS and JavaScript</p>
+    </div>
+
+    <p id="storage-note" class="storage-note" hidden></p>
+  </footer>
+
+  <!-- BOOKING FORM -->
+  <dialog id="booking-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-heading">
+      <div>
+        <p class="eyebrow">MAKE TIME FOR YOURSELF</p>
+        <h2 id="dialog-title">Book your visit</h2>
+      </div>
+
+      <button
+        id="close-dialog"
+        class="close-button"
+        type="button"
+        aria-label="Close booking form"
+      >
+        ×
+      </button>
+    </div>
+
+    <div class="selected-service">
+      <strong id="selected-service-name"></strong>
+      <span id="selected-service-details"></span>
+    </div>
+
+    <p class="notice">
+      Please use sample details. This form creates a demo
+      appointment on this browser.
+    </p>
+
+    <form id="booking-form">
+      <div class="form-grid">
+        <label>
+          Your barber
+
+          <select id="booking-barber" required>
+            <option value="any">Anyone available</option>
+            <option value="tobi">Tobi</option>
+            <option value="emeka">Emeka</option>
+          </select>
+        </label>
+
+        <label>
+          Date
+
+          <input id="booking-date" type="date" required>
+        </label>
+      </div>
+
+      <label>
+        Available time
+
+        <select id="booking-time" required></select>
+      </label>
+
+      <p id="slots-information" class="small-text"></p>
+
+      <label>
+        Full name
+
+        <input
+          id="customer-name"
+          type="text"
+          placeholder="Alex Demo"
+          minlength="2"
+          maxlength="80"
+          autocomplete="off"
+          required
+        >
+      </label>
+
+      <label>
+        Phone number
+
+        <input
+          id="customer-phone"
+          type="tel"
+          placeholder="08000000000"
+          maxlength="22"
+          autocomplete="off"
+          required
+        >
+      </label>
+
+      <label class="checkbox-label">
+        <input id="demo-consent" type="checkbox" required>
+
+        <span>
+          I understand this is a demo appointment
+          saved in this browser.
+        </span>
+      </label>
+
+      <p id="booking-error" class="form-error" role="alert"></p>
+
+      <button id="submit-booking" class="button primary full-width">
+        Confirm demo booking
+      </button>
+    </form>
+  </dialog>
+
+  <div
+    id="toast"
+    class="toast"
+    role="status"
+    aria-live="polite"
+  ></div>
+
+  <noscript>
+    <p class="notice">
+      Enable JavaScript to use the booking features.
+    </p>
+  </noscript>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
